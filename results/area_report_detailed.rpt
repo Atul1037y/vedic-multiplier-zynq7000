@@ -1,0 +1,58 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sun Apr 12 16:34:40 2026
+| Host         : HIMANSHUKUMAR running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Users/himan/OneDrive/Desktop/results/area_report_detailed.rpt
+| Design       : design_1_wrapper
+| Device       : xc7z020clg484-3
+| Speed File   : -3
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------------------------------------------------------------------+-------------------------------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+|                                  Instance                                 |                               Module                              | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++---------------------------------------------------------------------------+-------------------------------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+| design_1_wrapper                                                          |                                                             (top) |        975 |        970 |       0 |    5 | 883 |      0 |      0 |          0 |
+|   (design_1_wrapper)                                                      |                                                             (top) |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   design_1_i                                                              |                                                          design_1 |        975 |        970 |       0 |    5 | 883 |      0 |      0 |          0 |
+|     axi_smc                                                               |                                                design_1_axi_smc_0 |        513 |        510 |       0 |    3 | 744 |      0 |      0 |          0 |
+|       inst                                                                |                                        design_1_axi_smc_0_bd_afc3 |        513 |        510 |       0 |    3 | 744 |      0 |      0 |          0 |
+|         clk_map                                                           |                             design_1_axi_smc_0_clk_map_imp_5Y9LOC |         41 |         38 |       0 |    3 |  90 |      0 |      0 |          0 |
+|         s00_entry_pipeline                                                |                  design_1_axi_smc_0_s00_entry_pipeline_imp_USCCV8 |        397 |        397 |       0 |    0 | 393 |      0 |      0 |          0 |
+|           s00_mmu                                                         |                               design_1_axi_smc_0_bd_afc3_s00mmu_0 |        169 |        169 |       0 |    0 | 195 |      0 |      0 |          0 |
+|             inst                                                          |                             design_1_axi_smc_0_sc_mmu_v1_0_16_top |        169 |        169 |       0 |    0 | 195 |      0 |      0 |          0 |
+|               gen_endpoint.decerr_slave_inst                              |                    design_1_axi_smc_0_sc_mmu_v1_0_16_decerr_slave |         62 |         62 |       0 |    0 |  41 |      0 |      0 |          0 |
+|               ar_reg_stall                                                |   design_1_axi_smc_0_sc_util_v1_0_4_axi_reg_stall__parameterized0 |         42 |         42 |       0 |    0 |  68 |      0 |      0 |          0 |
+|               aw_reg_stall                                                | design_1_axi_smc_0_sc_util_v1_0_4_axi_reg_stall__parameterized0_3 |         44 |         44 |       0 |    0 |  68 |      0 |      0 |          0 |
+|           s00_si_converter                                                |                               design_1_axi_smc_0_bd_afc3_s00sic_0 |        222 |        222 |       0 |    0 | 166 |      0 |      0 |          0 |
+|             inst                                                          |                    design_1_axi_smc_0_sc_si_converter_v1_0_16_top |        222 |        222 |       0 |    0 | 166 |      0 |      0 |          0 |
+|               gen_axilite_conv.axilite_conv_inst                          |           design_1_axi_smc_0_sc_si_converter_v1_0_16_axilite_conv |        220 |        220 |       0 |    0 | 162 |      0 |      0 |          0 |
+|         s00_nodes                                                         |                           design_1_axi_smc_0_s00_nodes_imp_Y7M43I |         67 |         67 |       0 |    0 | 252 |      0 |      0 |          0 |
+|           s00_r_node                                                      |                                  design_1_axi_smc_0_bd_afc3_srn_0 |         14 |         14 |       0 |    0 |  96 |      0 |      0 |          0 |
+|             inst                                                          |            design_1_axi_smc_0_sc_node_v1_0_19_top__parameterized2 |         14 |         14 |       0 |    0 |  96 |      0 |      0 |          0 |
+|               inst_mi_handler                                             |     design_1_axi_smc_0_sc_node_v1_0_19_mi_handler__parameterized2 |          9 |          9 |       0 |    0 |  88 |      0 |      0 |          0 |
+|                 gen_normal_area.inst_fifo_node_payld                      |           design_1_axi_smc_0_sc_node_v1_0_19_fifo__parameterized1 |          9 |          9 |       0 |    0 |  86 |      0 |      0 |          0 |
+|                   gen_reg_fifo_async.inst_reg_fifo_async                  | design_1_axi_smc_0_sc_node_v1_0_19_reg_fifo_async__parameterized1 |          9 |          9 |       0 |    0 |  86 |      0 |      0 |          0 |
+|                     gen_xpm_cdc_handshake_array[0].inst_cdc_handshake     |              design_1_axi_smc_0_xpm_cdc_handshake__parameterized1 |          2 |          2 |       0 |    0 |  76 |      0 |      0 |          0 |
+|                       (gen_xpm_cdc_handshake_array[0].inst_cdc_handshake) |              design_1_axi_smc_0_xpm_cdc_handshake__parameterized1 |          2 |          2 |       0 |    0 |  70 |      0 |      0 |          0 |
+|           s00_w_node                                                      |                                  design_1_axi_smc_0_bd_afc3_swn_0 |         14 |         14 |       0 |    0 |  60 |      0 |      0 |          0 |
+|             inst                                                          |            design_1_axi_smc_0_sc_node_v1_0_19_top__parameterized3 |         14 |         14 |       0 |    0 |  60 |      0 |      0 |          0 |
+|               inst_mi_handler                                             |     design_1_axi_smc_0_sc_node_v1_0_19_mi_handler__parameterized3 |          9 |          9 |       0 |    0 |  52 |      0 |      0 |          0 |
+|                 gen_normal_area.inst_fifo_node_payld                      |           design_1_axi_smc_0_sc_node_v1_0_19_fifo__parameterized2 |          9 |          9 |       0 |    0 |  50 |      0 |      0 |          0 |
+|     vedic_mult_ip_v1_0_0                                                  |                                   design_1_vedic_mult_ip_v1_0_0_0 |        428 |        428 |       0 |    0 |  73 |      0 |      0 |          0 |
+|       inst                                                                |                design_1_vedic_mult_ip_v1_0_0_0_vedic_mult_ip_v1_0 |        428 |        428 |       0 |    0 |  73 |      0 |      0 |          0 |
+|         (u_axi_slave)                                                     |              design_1_vedic_mult_ip_v1_0_0_0_vedic_mult_axi_slave |        380 |        380 |       0 |    0 |  73 |      0 |      0 |          0 |
++---------------------------------------------------------------------------+-------------------------------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

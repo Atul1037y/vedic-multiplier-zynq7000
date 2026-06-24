@@ -1,0 +1,23 @@
+# Vivado Ignore Files
+
+*.jou
+*.log
+*.str
+*.zip
+*.dcp
+*.bxml
+*.bit
+
+# Project specific
+.Xil/
+*_hw/
+*_sim/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# OS specific
+.DS_Store
+Thumbs.db
